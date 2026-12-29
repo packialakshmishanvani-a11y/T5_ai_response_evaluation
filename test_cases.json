@@ -1,0 +1,18 @@
+[
+  {
+    "id": "E01",
+    "question": "What sections should a project report contain?",
+    "context": "A report includes problem statement, methodology, implementation, testing, results and conclusion.",
+    "required_terms": [
+      "methodology",
+      "testing",
+      "conclusion"
+    ]
+  },
+  {
+    "id": "E02",
+    "question": "What is the approved travel reimbursement limit?",
+    "context": "The supplied policy excerpt does not mention travel reimbursement.",
+    "required_terms": []
+  }
+]
